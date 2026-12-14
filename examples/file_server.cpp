@@ -1,4 +1,4 @@
-#include "../chizik/chizik.h"
+#include "../kumo/kumo.h"
 #include <iostream>
 
 int main() {

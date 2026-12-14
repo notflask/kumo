@@ -16,7 +16,7 @@ usage() {
     echo "  -h, --help           Show this help message"
     echo ""
     echo "Targets:"
-    echo "  all (default), http_server, chizik, chizik_tests"
+    echo "  all (default), http_server, kumo, kumo_tests"
 }
 
 # Parse options

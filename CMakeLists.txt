@@ -14,14 +14,14 @@ set(gtest_force_shared_crt ON CACHE BOOL "" FORCE)
 FetchContent_MakeAvailable(googletest)
 
 enable_testing()
-add_subdirectory(chizik)
+add_subdirectory(kumo)
 
 # Examples
 add_executable(http_server_example examples/http_server.cpp)
-target_link_libraries(http_server_example PRIVATE chizik)
+target_link_libraries(http_server_example PRIVATE kumo)
 
 add_executable(file_server_example examples/file_server.cpp)
-target_link_libraries(file_server_example PRIVATE chizik)
+target_link_libraries(file_server_example PRIVATE kumo)
 
 add_executable(benchmark benchmark.cpp)
-target_link_libraries(benchmark PRIVATE chizik)
+target_link_libraries(benchmark PRIVATE kumo)

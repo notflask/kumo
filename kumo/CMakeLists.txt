@@ -1,4 +1,4 @@
-add_library(chizik
+add_library(kumo
     Socket.cpp
     Socket.h
     HttpRequest.h
@@ -9,6 +9,6 @@ add_library(chizik
     ContentType.h
 )
 
-target_include_directories(chizik PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
+target_include_directories(kumo PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
 
 add_subdirectory(tests)

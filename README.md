@@ -1,4 +1,4 @@
-# chizik
+# kumo
 
 A lightweight HTTP server library written in C++20. Built from scratch using POSIX sockets with no external dependencies.
 
@@ -60,7 +60,7 @@ The code for these examples is located in the `examples/` directory.
 The `http_server_example` demonstrates how to set up routes, handle POST data, and return JSON.
 
 ```cpp
-#include "chizik/chizik.h"
+#include "kumo/kumo.h"
 #include <iostream>
 
 int main() {
@@ -88,7 +88,7 @@ int main() {
 The `file_server_example` is built on top of `HttpServer` and handles serving files from a local directory.
 
 ```cpp
-#include "chizik/chizik.h"
+#include "kumo/kumo.h"
 
 int main() {
     // Serves files from the "public" directory
@@ -106,9 +106,9 @@ To run the unit tests for the core components:
 
 ## Project Structure
 
-- `chizik/`: Core library source.
-- `chizik/server/`: HttpServer and FileServer implementations.
-- `chizik/tests/`: Unit tests using GoogleTest.
+- `kumo/`: Core library source.
+- `kumo/server/`: HttpServer and FileServer implementations.
+- `kumo/tests/`: Unit tests using GoogleTest.
 - `examples/`: Ready-to-run demonstration files.
 - `scripts/`: Utility scripts for building, running, and testing.
 

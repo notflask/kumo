@@ -1,4 +1,4 @@
-# chizik — TODO
+# kumo — TODO
 
 ## 🐛 Bugs / Korrektheit
 
@@ -12,7 +12,7 @@
 - [x] `HttpServer` — keine `put()` und `delete_()` Methoden
 - [x] `HttpServer` — Multithreading fehlt, aktuell nur ein Request gleichzeitig möglich
 - [ ] `HttpServer` — **Thread Pool Optimierung** (für M4 Pro Performance)
-    - [ ] `chizik/ThreadPool.h` erstellen
+    - [ ] `kumo/ThreadPool.h` erstellen
     - [ ] Queue für Tasks und Worker-Threads implementieren
     - [ ] Synchronisation mit `std::mutex` und `std::condition_variable`
     - [ ] Integration in `HttpServer::run()`
@@ -22,9 +22,9 @@
 
 ## 🧹 Code-Qualität
 
-- [x] `chizik/server/FileServer.h` — `#include "server/HttpServer.h"` sollte `#include "HttpServer.h"` sein
+- [x] `kumo/server/FileServer.h` — `#include "server/HttpServer.h"` sollte `#include "HttpServer.h"` sein
 - [x] `HttpServer` — `find_handler` ist `public` nur für Tests — besser `private` lassen
-- [x] `chizik/CMakeLists.txt` — `examples/` Ordner ist nicht als Target registriert
+- [x] `kumo/CMakeLists.txt` — `examples/` Ordner ist nicht als Target registriert
 
 ## 📖 Dokumentation
 

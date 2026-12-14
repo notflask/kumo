@@ -12,7 +12,7 @@ usage() {
     echo "  -h, --help           Show this help message"
     echo ""
     echo "Targets:"
-    echo "  http_server (default), chizik_tests"
+    echo "  http_server (default), kumo_tests"
 }
 
 # Parse options
@@ -40,8 +40,8 @@ done
 BUILD_DIR="build/$(echo $BUILD_TYPE | tr '[:upper:]' '[:lower:]')"
 EXECUTABLE="$BUILD_DIR/$TARGET"
 
-if [[ "$TARGET" == "chizik_tests" ]]; then
-    EXECUTABLE="$BUILD_DIR/chizik/tests/chizik_tests"
+if [[ "$TARGET" == "kumo_tests" ]]; then
+    EXECUTABLE="$BUILD_DIR/kumo/tests/kumo_tests"
 fi
 
 echo "Building $TARGET..."

@@ -1,4 +1,4 @@
-#include "../chizik/chizik.h"
+#include "../kumo/kumo.h"
 #include <iostream>
 
 int main() {
@@ -6,7 +6,7 @@ int main() {
 
     // 1. Static HTML Route
     server.get("/", [](const HttpRequest& req, HttpResponse& res) {
-        res.body = "<h1>Chizik Multi-Feature Example</h1>"
+        res.body = "<h1>Kumo Multi-Feature Example</h1>"
                    "<ul>"
                    "<li><a href='/hello'>Simple GET</a></li>"
                    "<li><a href='/api/v1/status'>JSON API</a></li>"
@@ -16,7 +16,7 @@ int main() {
     });
 
     server.get("/hello", [](const HttpRequest& req, HttpResponse& res) {
-        res.body = "<h1>Hello from Chizik!</h1>";
+        res.body = "<h1>Hello from Kumo!</h1>";
         res.headers["Content-Type"] = "text/html";
     });
 
