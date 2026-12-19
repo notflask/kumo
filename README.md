@@ -1,16 +1,16 @@
-<h1><img src="./assets/kumo.svg" alt="" width="64" align="absmiddle" /> kumo</h1>
+<h2><img src="./assets/kumo.svg" alt="" width="40" align="absmiddle" />&nbsp;&nbsp;kumo</h2>
 
-### Eine schlanke C++-Bibliothek für HTTP-Server
+**Eine schlanke C++-Bibliothek für HTTP-Server**
 
 Du willst ein paar JSON-Routen oder einen Ordner mit HTML ausliefern, ohne ein großes Framework einzubinden. Mit kumo reichen dafür ein paar Zeilen C++.
 
-## So funktioniert’s
+### So funktioniert’s
 
 - Routen für GET und POST, auch mit Platzhaltern wie `/api/*`.
 - `FileServer` liefert einen Ordner aus, erkennt den Content-Type und blockt Pfade wie `../`.
 - Nur POSIX-Sockets und C++20, keine weiteren Abhängigkeiten.
 
-## Installation unter Linux und macOS
+### Installation unter Linux und macOS
 
 ```bash
 git clone https://github.com/notflask/kumo.git
